@@ -2,7 +2,10 @@ import { Link } from 'react-router-dom';
 import {
   ArrowRight, Clock, Layers, Users, CheckSquare, MessageCircle, BarChart2,
   ShieldCheck, Zap, Globe, BedDouble, Coffee, Calendar, MapPin, Smartphone,
-  Tablet, Laptop, Upload, ChevronRight, Check,
+  Tablet, Laptop, Upload, Send, QrCode, Link2, FileText, Settings, Target,
+  TrendingUp, Coins, Receipt, Flag, HeartPulse, Plane, Moon, Handshake,
+  Briefcase, Headphones, Sparkles, CheckCircle2, Landmark, Store, Infinity,
+  Search, Lightbulb,
 } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import Seo from '../components/Seo';
@@ -15,6 +18,10 @@ const TEAM_IMG = 'https://images.pexels.com/photos/4353574/pexels-photo-4353574.
 const CAFE_IMG = 'https://images.pexels.com/photos/31039340/pexels-photo-31039340.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
 const RESORT_IMG = 'https://images.pexels.com/photos/8414420/pexels-photo-8414420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
 const BEACH_SUNSET_IMG = 'https://images.pexels.com/photos/11398739/pexels-photo-11398739.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
+const OWNER_IMG = 'https://images.pexels.com/photos/17638694/pexels-photo-17638694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
+const SUPPORT_IMG = 'https://images.pexels.com/photos/7709110/pexels-photo-7709110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
+const COFFEE_IMG = 'https://images.pexels.com/photos/8036585/pexels-photo-8036585.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
+const MEETING_IMG = 'https://images.pexels.com/photos/7821546/pexels-photo-7821546.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
 
 function OrangeLine() {
   return <div className="mt-5 mb-6 w-10 h-1 rounded-full bg-gradient-to-r from-[#FF5C1A] to-[#FFCB01]" />;
@@ -733,6 +740,497 @@ export default function Home() {
               </div>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      {/* ===== THE HIDDEN COST ===== */}
+      <section className="relative py-24 lg:py-32 bg-white overflow-hidden">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">The hidden cost of staying in control</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">
+                  The business can be rewarding. But it can also quietly take a personal toll.
+                </h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <div className="grid sm:grid-cols-2 gap-3 mb-8">
+                  {[
+                    { icon: Users, label: 'Less time with family.' },
+                    { icon: HeartPulse, label: 'Less time for your health.' },
+                    { icon: Plane, label: 'Holidays that turn into work.' },
+                    { icon: Moon, label: 'A mind that rarely switches off.' },
+                    { icon: HeartPulse, label: 'Higher stress, over time.' },
+                  ].map(({ icon: Icon, label }) => (
+                    <div key={label} className="flex items-center gap-3 rounded-2xl border border-navy-100 bg-navy-50/40 px-4 py-3">
+                      <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white border border-navy-100">
+                        <Icon className="h-4 w-4 text-navy-700" />
+                      </span>
+                      <span className="text-sm font-medium text-navy-700">{label}</span>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="border-l-4 border-[#FF5C1A] pl-5 py-1">
+                  <p className="font-display text-xl font-bold text-navy-800">You built this business to create a better life. <span className="gradient-brand-text">Not to be busy all the time.</span></p>
+                </div>
+              </Reveal>
+            </div>
+            <Reveal delay={2} className="relative">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src={COFFEE_IMG} alt="Quiet laptop and coffee by a tropical view" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-800/35 to-transparent" />
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== REMOTE OWNERSHIP ===== */}
+      <section className="relative py-24 lg:py-32 bg-navy-50/40 overflow-hidden">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <Reveal className="relative order-2 lg:order-1">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src={OWNER_IMG} alt="Business owner viewing a tablet near the sea" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-800/35 to-transparent" />
+              </div>
+            </Reveal>
+            <div className="order-1 lg:order-2">
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Different places. The same responsibility.</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">
+                  Your investment may be in Sri Lanka, while your life is in another city or country.
+                </h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-base leading-relaxed mb-6">You've entrusted your business to a local team, but staying informed can still be a challenge.</p>
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">
+                  {[
+                    { icon: TrendingUp, label: 'How is the business performing?' },
+                    { icon: Coins, label: 'Where is the money going?' },
+                    { icon: FileText, label: 'Are expenses properly documented?' },
+                    { icon: Users, label: 'Am I getting the right information?' },
+                    { icon: MapPin, label: 'Can I manage multiple locations easily?' },
+                  ].map(({ icon: Icon, label }) => (
+                    <div key={label} className="rounded-2xl bg-white border border-navy-100 p-4 text-center">
+                      <Icon className="h-5 w-5 text-brand-orange mx-auto mb-2" />
+                      <p className="text-xs leading-snug font-medium text-navy-700">{label}</p>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="rounded-2xl bg-white border border-navy-100 px-5 py-4 flex items-center gap-3">
+                  <Globe className="h-7 w-7 text-brand-orange shrink-0" />
+                  <p className="font-display text-lg font-bold text-navy-800">Distance should not mean uncertainty. <span className="gradient-brand-text">Stay connected to what you've built.</span></p>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== MULTI-LOCATION ===== */}
+      <section className="relative py-24 lg:py-32 bg-white">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-16 items-center">
+            <div>
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">For local owners & managers</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">
+                  Close to your business. Yet it still takes too much.
+                </h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-base leading-relaxed mb-6">You may live in Colombo while your business operates in Galle, Ahangama, Weligama or Mirissa.</p>
+                <p className="text-navy-500 text-sm leading-relaxed mb-8">You can't be at every location, check every transaction or handle every detail yourself.</p>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="space-y-3">
+                  {[
+                    { icon: MapPin, label: 'Multiple locations to manage.' },
+                    { icon: Layers, label: 'Information in different places.' },
+                    { icon: FileText, label: 'Reports that take too much time.' },
+                    { icon: Users, label: 'Too much dependence on a few people.' },
+                    { icon: BarChart2, label: 'A growing business that needs a clearer view.' },
+                  ].map(({ icon: Icon, label }) => (
+                    <div key={label} className="flex items-center gap-3 rounded-2xl border border-navy-100 bg-navy-50/40 px-4 py-3">
+                      <Icon className="h-5 w-5 text-brand-orange" />
+                      <span className="text-sm font-semibold text-navy-700">{label}</span>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+            </div>
+            <Reveal delay={2} className="relative">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src={HERO_IMG} alt="Tropical business location by the sea" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-800/50 to-transparent" />
+                <div className="absolute bottom-6 left-6 right-6 rounded-2xl bg-white/90 backdrop-blur px-5 py-4">
+                  <p className="font-display text-lg font-bold text-navy-800">You should be able to understand your business <span className="gradient-brand-text">without constantly travelling to it.</span></p>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== APPROACH AND EXPERIENCE ===== */}
+      <section className="relative py-24 lg:py-32 bg-navy-50/40">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">The Approach</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">
+                  A different approach to <span className="gradient-brand-text">business management.</span>
+                </h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-base leading-relaxed mb-8">Keep the way you run your business. Let MinchiHQ take care of your business information, records and insights — accurately, consistently and in the background.</p>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="grid sm:grid-cols-3 gap-3">
+                  {[
+                    { icon: Store, title: 'You manage', text: 'your business your way.' },
+                    { icon: Layers, title: 'MinchiHQ organises', text: 'manages and makes sense of your business data.' },
+                    { icon: Target, title: 'The outcome', text: 'a more organised, controlled and valuable business.' },
+                  ].map(({ icon: Icon, title, text }, index) => (
+                    <div key={title} className={`rounded-2xl p-5 border ${index === 2 ? 'bg-navy-800 border-navy-800' : 'bg-white border-navy-100'}`}>
+                      <Icon className={`h-6 w-6 mb-4 ${index === 2 ? 'text-brand-yellow' : 'text-brand-orange'}`} />
+                      <p className={`font-bold text-sm ${index === 2 ? 'text-white' : 'text-navy-800'}`}>{title}</p>
+                      <p className={`text-xs leading-relaxed mt-1 ${index === 2 ? 'text-navy-200' : 'text-navy-500'}`}>{text}</p>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+            </div>
+            <div>
+              <Reveal delay={2} className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src={CAFE_IMG} alt="Laptop at a tropical hospitality business" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-800/40 to-transparent" />
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="mt-6 rounded-2xl bg-white border border-navy-100 px-5 py-4">
+                  <p className="font-display text-xl font-bold text-navy-800">Built around your business <span className="gradient-brand-text">reality.</span></p>
+                  <p className="mt-2 text-sm text-navy-500">Flexible, simple and reliable, whether you're at the business, at home or anywhere in the world.</p>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== PEOPLE, TECHNOLOGY AND EXPERTISE ===== */}
+      <section className="relative py-24 lg:py-32 bg-white">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <Reveal className="relative order-2 lg:order-1">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src={MEETING_IMG} alt="Business people reviewing information together" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-800/35 to-transparent" />
+              </div>
+            </Reveal>
+            <div className="order-1 lg:order-2">
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">The People & Technology</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">
+                  People, technology and expertise working together <span className="gradient-brand-text">for your business.</span>
+                </h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-base leading-relaxed mb-8">MinchiHQ is not just an app. It's a managed business ecosystem that combines a simple platform, a dedicated team and intelligent insights to turn your business information into real outcomes.</p>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="grid sm:grid-cols-3 gap-3">
+                  {[
+                    { icon: Laptop, title: 'A Simple Platform', text: 'Capture, organise and understand your business information.' },
+                    { icon: Headphones, title: 'A Dedicated Team', text: 'People who handle the work, verify your data and keep things on track.' },
+                    { icon: Sparkles, title: 'Intelligent Insights', text: 'Answers, analysis and recommendations to help you make better decisions, faster.' },
+                  ].map(({ icon: Icon, title, text }) => (
+                    <div key={title} className="rounded-2xl border border-navy-100 bg-navy-50/40 p-5">
+                      <Icon className="h-6 w-6 text-brand-orange mb-4" />
+                      <p className="font-bold text-navy-800 text-sm">{title}</p>
+                      <p className="mt-2 text-xs text-navy-500 leading-relaxed">{text}</p>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== RECEIVE AND COLLECT ===== */}
+      <section className="relative py-24 lg:py-32 bg-navy-50/40 overflow-hidden">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Receive & Collect</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-5xl lg:text-6xl font-bold leading-[1.0] tracking-tighter text-navy-800">
+                  Just send a <span className="gradient-brand-text">Minchi.</span>
+                </h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-base leading-relaxed mb-8">Get your business documents to MinchiHQ in the easiest way for you and your partners.</p>
+                <h3 className="font-display text-2xl font-bold text-navy-800 mb-5">Three simple ways to send.</h3>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="grid sm:grid-cols-3 gap-3 mb-8">
+                  {[
+                    { icon: Link2, title: 'Receiving Link', text: "Open your business's unique link and send your documents." },
+                    { icon: Smartphone, title: 'MinchiHQ App', text: 'Share directly from your phone.' },
+                    { icon: QrCode, title: 'QR Code', text: "Scan each other's QR code to send instantly." },
+                  ].map(({ icon: Icon, title, text }) => (
+                    <div key={title} className="rounded-2xl bg-white border border-navy-100 p-4">
+                      <Icon className="h-6 w-6 text-brand-orange mb-3" />
+                      <p className="font-bold text-navy-800 text-sm">{title}</p>
+                      <p className="mt-2 text-xs text-navy-500 leading-relaxed">{text}</p>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+              <Reveal delay={4}>
+                <p className="font-display text-2xl font-bold text-navy-800">From anyone, <span className="gradient-brand-text">anywhere.</span></p>
+                <div className="flex flex-wrap gap-2 mt-4">
+                  {['Suppliers', 'Your Team', 'Partners', 'Other Businesses'].map((label) => <span key={label} className="rounded-full border border-navy-100 bg-white px-4 py-2 text-xs font-semibold text-navy-700">{label}</span>)}
+                </div>
+              </Reveal>
+            </div>
+            <Reveal delay={2} className="relative">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src={TEAM_IMG} alt="Hospitality team receiving a business document" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-800/50 to-transparent" />
+                <div className="absolute bottom-6 left-6 right-6 rounded-2xl bg-white/90 backdrop-blur px-5 py-4 flex items-center gap-3">
+                  <Send className="h-6 w-6 text-brand-orange shrink-0" />
+                  <p className="font-bold text-navy-800 text-sm">Document received. <span className="text-navy-500 font-normal">We're processing your business information.</span></p>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BEHIND THE SCENES ===== */}
+      <section className="relative py-24 lg:py-32 bg-white">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <Reveal className="relative order-2 lg:order-1">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src={SUPPORT_IMG} alt="Dedicated MinchiHQ support team working behind the scenes" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-800/40 to-transparent" />
+              </div>
+            </Reveal>
+            <div className="order-1 lg:order-2">
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Behind the Scenes</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">
+                  What happens beyond your <span className="gradient-brand-text">business?</span>
+                </h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-base leading-relaxed mb-8">While you focus on your guests, customers and operations, MinchiHQ works in the background to turn your business information into reliable and useful outcomes.</p>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="space-y-4">
+                  {[
+                    { icon: Upload, title: 'Collect', text: 'Receive your business documents and records.' },
+                    { icon: Settings, title: 'Organise', text: 'Process, verify and keep everything in order.' },
+                    { icon: BarChart2, title: 'Understand', text: 'Turn your information into clear insights.' },
+                    { icon: Target, title: 'Deliver', text: 'Give you the right information, reports and support when you need it.' },
+                  ].map(({ icon: Icon, title, text }, i) => (
+                    <div key={title} className="flex items-start gap-4">
+                      <div className="flex flex-col items-center">
+                        <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl gradient-brand"><Icon className="h-5 w-5 text-white" /></span>
+                        {i < 3 && <span className="w-px h-5 bg-brand-orange/30" />}
+                      </div>
+                      <div className="pt-1"><p className="font-bold text-navy-800">{title}</p><p className="text-sm text-navy-500 mt-1">{text}</p></div>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+              <Reveal delay={4}>
+                <div className="mt-8 rounded-2xl bg-navy-800 px-6 py-5"><p className="font-display text-xl font-bold text-white">You run the business. <span className="gradient-brand-text">We handle the information.</span></p></div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BUSINESS INSIGHTS AND AI ===== */}
+      <section className="relative py-24 lg:py-32 bg-navy-50/40 overflow-hidden">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Business Insights</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">Explore your business <span className="gradient-brand-text">beyond the numbers.</span></h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-base leading-relaxed mb-8">Turn your daily business information into clear insights, spot trends, understand what's working and make better decisions, faster.</p>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="grid grid-cols-2 gap-3">
+                  {[
+                    { icon: TrendingUp, title: 'Business Performance', text: "See how you're doing across locations." },
+                    { icon: Target, title: 'Trends & Opportunities', text: "Spot what's growing and where to improve." },
+                    { icon: Settings, title: 'Operational Clarity', text: 'Understand costs, margin and efficiency.' },
+                    { icon: Sparkles, title: 'AI-Powered Insights', text: 'Ask Minchi and get answers for your business.' },
+                  ].map(({ icon: Icon, title, text }) => (
+                    <div key={title} className="rounded-2xl border border-navy-100 bg-white p-5"><Icon className="h-6 w-6 text-brand-orange mb-3" /><p className="font-bold text-navy-800 text-sm">{title}</p><p className="mt-2 text-xs text-navy-500 leading-relaxed">{text}</p></div>
+                  ))}
+                </div>
+              </Reveal>
+            </div>
+            <Reveal delay={2} className="relative">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]">
+                <img src="/MinchiHQ_Business_Co-Pilot_Dashboard_50.png" alt="MinchiHQ business insights dashboard" className="w-full h-full object-cover object-left" />
+              </div>
+            </Reveal>
+          </div>
+          <div className="mt-16 grid lg:grid-cols-2 gap-10 items-center">
+            <Reveal className="relative">
+              <div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] max-w-md mx-auto shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)] bg-white">
+                <img src="/MinchiHQ_Ask_Minchi_App_Interface_50.png" alt="Ask Minchi mobile interface" className="w-full h-full object-contain p-5" />
+              </div>
+            </Reveal>
+            <div>
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">AI Business Assistant</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-4 font-display text-5xl lg:text-6xl font-bold leading-[1.0] tracking-tighter text-navy-800">Ask <span className="gradient-brand-text">Minchi.</span></h2>
+              </Reveal>
+              <OrangeLine />
+              <Reveal delay={2}>
+                <p className="text-navy-500 text-lg leading-relaxed mb-8">Get clear, business-ready answers from your own business information.</p>
+                <div className="space-y-4">
+                  {[
+                    { icon: BarChart2, title: 'Understand performance' },
+                    { icon: Target, title: 'Find opportunities' },
+                    { icon: Zap, title: 'Make faster decisions' },
+                  ].map(({ icon: Icon, title }) => <div key={title} className="flex items-center gap-4"><span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white border border-navy-100"><Icon className="h-5 w-5 text-brand-orange" /></span><span className="font-semibold text-navy-700">{title}</span></div>)}
+                </div>
+              </Reveal>
+              <Reveal delay={3}>
+                <div className="mt-8 rounded-2xl bg-navy-800 px-6 py-5"><p className="font-display text-xl font-bold text-white">Your business questions. <span className="gradient-brand-text">Answers from your real data.</span></p></div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BUSINESS FREEDOM AND TEAM SUPPORT ===== */}
+      <section className="relative py-24 lg:py-32 bg-white">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <Reveal><span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Business Freedom</span></Reveal>
+              <Reveal delay={1}><h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">Your business. Your <span className="gradient-brand-text">peace of mind.</span></h2></Reveal>
+              <OrangeLine />
+              <Reveal delay={2}><p className="text-navy-500 text-base leading-relaxed mb-8">Stay informed and in control of your business — anytime, anywhere.</p></Reveal>
+              <Reveal delay={3}><div className="grid sm:grid-cols-2 gap-3">{[
+                { icon: Smartphone, label: 'Check your business anytime' },
+                { icon: Bell, label: 'Get important updates' },
+                { icon: TrendingUp, label: 'Spot opportunities early' },
+                { icon: Zap, label: 'Make confident decisions' },
+              ].map(({ icon: Icon, label }) => <div key={label} className="flex items-center gap-3 border-b border-navy-100 py-4"><Icon className="h-5 w-5 text-brand-orange" /><span className="text-sm font-medium text-navy-700">{label}</span></div>)}</div></Reveal>
+            </div>
+            <Reveal delay={2} className="relative"><div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]"><img src={OWNER_IMG} alt="Owner staying connected to their business" className="w-full h-full object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-navy-800/35 to-transparent" /></div></Reveal>
+          </div>
+          <div className="mt-20 grid lg:grid-cols-2 gap-16 items-center">
+            <Reveal className="relative order-2 lg:order-1"><div className="relative rounded-[2.5rem] overflow-hidden aspect-[4/3] shadow-[0_32px_80px_-20px_rgba(21,22,42,0.2)]"><img src={TEAM_IMG} alt="Hospitality team serving guests" className="w-full h-full object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-navy-800/35 to-transparent" /></div></Reveal>
+            <div className="order-1 lg:order-2"><Reveal><span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Your Operations, Our Background Support</span></Reveal><Reveal delay={1}><h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">Your team deserves to focus on guests, <span className="gradient-brand-text">not software.</span></h2></Reveal><OrangeLine /><Reveal delay={2}><p className="text-navy-500 text-base leading-relaxed mb-8">We handle the business information, so your team can do what they do best — create great guest experiences.</p></Reveal><Reveal delay={3}><div className="grid sm:grid-cols-2 gap-4"><div className="rounded-2xl border border-navy-100 bg-navy-50/40 p-5"><p className="font-bold text-navy-800">Your Team</p><p className="text-xs text-navy-500 mt-2">Serve guests, run daily operations and grow the business.</p></div><div className="rounded-2xl border border-navy-100 bg-navy-50/40 p-5"><p className="font-bold text-navy-800">MinchiHQ</p><p className="text-xs text-navy-500 mt-2">Collect records, keep information accurate and turn it into useful outcomes.</p></div></div></Reveal></div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== 28-DAY ONBOARDING ===== */}
+      <section className="relative py-24 lg:py-32 bg-navy-50/40">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <Reveal><span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Business Readiness for Hospitality</span></Reveal>
+              <Reveal delay={1}><h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">A stronger business starts with <span className="gradient-brand-text">better information.</span></h2></Reveal>
+              <OrangeLine />
+              <Reveal delay={2}><p className="text-navy-500 text-base leading-relaxed mb-8">Keep your business records organised, up to date and ready for what's next.</p></Reveal>
+              <Reveal delay={3}><div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">{[
+                { icon: TrendingUp, label: 'Make Better Decisions' }, { icon: Clock, label: 'Save Time' }, { icon: Users, label: 'Manage Your Team & Payroll' }, { icon: Coins, label: 'Control Costs & Inventory' }, { icon: ShieldCheck, label: 'Prepare for Requirements' },
+              ].map(({ icon: Icon, label }) => <div key={label} className="rounded-2xl bg-white border border-navy-100 p-4 text-center"><Icon className="h-5 w-5 text-brand-orange mx-auto mb-2" /><p className="text-xs font-semibold text-navy-700 leading-snug">{label}</p></div>)}</div></Reveal>
+              <Reveal delay={4}><div className="rounded-2xl bg-white border border-navy-100 px-5 py-4 flex items-center gap-3"><FileText className="h-7 w-7 text-brand-orange shrink-0" /><p className="font-semibold text-navy-800 text-sm">Be better organised for Tax, VAT, EPF/ETF and Audits.</p></div></Reveal>
+            </div>
+            <Reveal delay={2}><div className="rounded-3xl bg-white border border-navy-100 p-7 lg:p-10"><div className="flex items-center gap-4 mb-8"><span className="inline-flex h-16 w-16 items-center justify-center rounded-2xl gradient-brand"><Calendar className="h-8 w-8 text-white" /></span><div><p className="font-display text-2xl font-bold text-navy-800">The 28-Day</p><p className="font-display text-2xl font-bold gradient-brand-text">Onboarding Roadmap</p></div></div><div className="space-y-3">{[
+                { phase: 'Days 1–7', title: 'Listen & Map', text: 'Understand your business, goals and current setup.' },
+                { phase: 'Days 8–17', title: 'Set Up & Absorb', text: 'Get everything ready, connect your information and start absorbing your business data.' },
+                { phase: 'Days 18–24', title: 'Run & Refine', text: 'Operate smoothly, check results and fine-tune for your business.' },
+                { phase: 'Days 25–28', title: 'Own the Clarity', text: 'Go forward with organised records, clearer insights and confidence.' },
+              ].map(({ phase, title, text }, i) => <div key={phase} className="flex gap-4 border-b border-navy-100 pb-4 last:border-0 last:pb-0"><span className={`h-2 w-2 rounded-full mt-2 shrink-0 ${i === 3 ? 'bg-green-500' : 'gradient-brand'}`} /><div><p className="text-xs font-bold uppercase tracking-wide text-navy-400">{phase}</p><p className="font-bold text-navy-800 mt-1">{title}</p><p className="text-xs text-navy-500 mt-1 leading-relaxed">{text}</p></div></div>)}</div></div></Reveal>
+          </div>
+          <p className="mt-8 text-xs text-navy-400 max-w-2xl">MinchiHQ helps you organise your business information and prepare for regulatory and professional requirements. It does not replace professional advice or guarantee regulatory compliance.</p>
+        </div>
+      </section>
+
+      {/* ===== THE MINCHIHQ DIFFERENCE ===== */}
+      <section className="relative py-24 lg:py-32 bg-white">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="max-w-3xl mb-12"><Reveal><span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">The MinchiHQ Difference</span></Reveal><Reveal delay={1}><h2 className="mt-4 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tighter text-navy-800">No new software routine for <span className="gradient-brand-text">your team.</span></h2></Reveal><OrangeLine /><Reveal delay={2}><p className="text-navy-500 text-base leading-relaxed">Your hospitality team keeps doing what they do best. MinchiHQ works behind the scenes to collect, organise and keep your business information ready.</p></Reveal></div>
+          <div className="grid lg:grid-cols-2 gap-6 mb-12">{[
+            { icon: Users, title: 'Your Team', text: 'Focuses on guests, service and great experiences.' },
+            { icon: Headphones, title: 'MinchiHQ', text: 'Collects, organises, verifies and keeps your business information ready for you.' },
+            { icon: Landmark, title: 'Business Owner', text: 'A clearer view of performance, costs and overall business health.' },
+            { icon: Briefcase, title: 'Professional Adviser', text: 'Well-organised, reliable information for reviews, filings and planning.' },
+          ].map(({ icon: Icon, title, text }) => <Reveal key={title}><div className="rounded-3xl border border-navy-100 bg-navy-50/40 p-7 flex items-start gap-4"><span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white border border-navy-100"><Icon className="h-6 w-6 text-brand-orange" /></span><div><p className="font-bold text-navy-800 text-lg">{title}</p><p className="mt-2 text-sm text-navy-500 leading-relaxed">{text}</p></div></div></Reveal>)}
+          </div>
+          <Reveal delay={2}><div className="grid grid-cols-2 sm:grid-cols-5 gap-3 rounded-3xl border border-navy-100 bg-white p-5">{[
+            { icon: BarChart2, text: 'Understand Performance' }, { icon: Layers, text: 'Manage Operations Better' }, { icon: Users, text: 'Work Together with Confidence' }, { icon: ShieldCheck, text: 'Prepare for Requirements' }, { icon: TrendingUp, text: "Plan for What's Next" },
+          ].map(({ icon: Icon, text }) => <div key={text} className="text-center p-3"><Icon className="h-5 w-5 text-brand-orange mx-auto mb-2" /><p className="text-xs font-semibold text-navy-700 leading-snug">{text}</p></div>)}</div></Reveal>
+        </div>
+      </section>
+
+      {/* ===== OaaS POSITIONING ===== */}
+      <section className="relative py-24 lg:py-32 bg-white overflow-hidden">
+        <div className="absolute left-1/2 top-0 h-64 w-64 -translate-x-1/2 rounded-full gradient-brand opacity-[0.06] blur-3xl" aria-hidden />
+        <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="text-center max-w-3xl mx-auto mb-14"><Reveal><span className="inline-flex items-center gap-2 rounded-full border border-navy-100 bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-navy-500"><span className="h-2 w-2 rounded-full gradient-brand" /> Outcome-as-a-service</span></Reveal><Reveal delay={1}><h2 className="mt-6 font-display text-5xl lg:text-7xl font-bold leading-[0.98] tracking-tighter text-navy-800">We don't just give you tools. <span className="gradient-brand-text">We deliver outcomes.</span></h2></Reveal><Reveal delay={2}><p className="mt-6 text-lg text-navy-500 leading-relaxed">Capture. Organise. Understand. Turn business information into real business outcomes — with the people, technology and intelligence to make it useful.</p></Reveal></div>
+          <Reveal delay={3}><div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">{[
+            { icon: FileText, title: 'Business Clarity', text: 'See how your business is performing.' },
+            { icon: Coins, title: 'Financial Control', text: 'Keep track of money, accounts and cash flow.' },
+            { icon: Receipt, title: 'Tax & Compliance', text: 'Stay ready for VAT, income tax, EPF/ETF and more.' },
+            { icon: Users, title: 'People & Payroll', text: 'Manage staff, salaries and related records.' },
+            { icon: Layers, title: 'Costs & Inventory', text: 'Understand costs, stock and usage.' },
+            { icon: Sparkles, title: 'Insights & Advice', text: 'Get clear insights and AI-powered answers from Ask Minchi.' },
+            { icon: Target, title: 'Better Decisions', text: 'Use clear, up-to-date information.' },
+            { icon: TrendingUp, title: 'Grow with Confidence', text: 'Make smarter decisions and plan ahead.' },
+          ].map(({ icon: Icon, title, text }) => <div key={title} className="rounded-3xl border border-navy-100 bg-navy-50/40 p-6 hover:bg-white hover:shadow-[0_20px_50px_-20px_rgba(21,22,42,0.14)] transition-all duration-300"><Icon className="h-6 w-6 text-brand-orange mb-4" /><p className="font-bold text-navy-800">{title}</p><p className="mt-2 text-sm text-navy-500 leading-relaxed">{text}</p></div>)}</div></Reveal>
+          <Reveal delay={4}><div className="mt-12 rounded-3xl bg-navy-800 px-8 py-8 lg:px-12 lg:py-10 flex flex-col lg:flex-row items-center gap-6"><Infinity className="h-12 w-12 text-brand-yellow shrink-0" /><p className="font-display text-2xl lg:text-3xl font-bold text-white flex-1">The information you have today, for better decisions <span className="gradient-brand-text">tomorrow.</span></p><Link to="/contact" className="group inline-flex items-center gap-2 rounded-full gradient-brand px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:gap-3">Start your outcome journey <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></Link></div></Reveal>
         </div>
       </section>
 
