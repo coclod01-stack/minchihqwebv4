@@ -5,7 +5,7 @@ import {
   Tablet, Laptop, Upload, Send, QrCode, Link2, FileText, Settings, Target,
   TrendingUp, Coins, Receipt, Flag, HeartPulse, Plane, Moon, Handshake,
   Briefcase, Headphones, Sparkles, CheckCircle2, Landmark, Store, Infinity,
-  Search, Lightbulb,
+  Search, Lightbulb, Bell,
 } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import Seo from '../components/Seo';
